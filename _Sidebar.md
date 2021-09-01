@@ -6,5 +6,5 @@
 
 ## 🧑‍🏫 학습 정리
 <ul> 
-passport-kakao와 jwt를 이용한 로그인
+<li><a href=''>passport-kakao와 jwt를 이용한 로그인</a></li>
 </ul>
